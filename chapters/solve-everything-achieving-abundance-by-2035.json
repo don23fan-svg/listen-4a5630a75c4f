@@ -1,0 +1,57 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 12,
+   "title": "Three Futures"
+  },
+  {
+   "startTime": 699,
+   "title": "The War on Scarcity"
+  },
+  {
+   "startTime": 1720,
+   "title": "The Thesis"
+  },
+  {
+   "startTime": 2272,
+   "title": "The Mechanics"
+  },
+  {
+   "startTime": 3064,
+   "title": "The Lock-In"
+  },
+  {
+   "startTime": 4161,
+   "title": "The Mobilization"
+  },
+  {
+   "startTime": 5275,
+   "title": "The Engine"
+  },
+  {
+   "startTime": 6392,
+   "title": "The Moonshots"
+  },
+  {
+   "startTime": 8545,
+   "title": "The Muddle vs. The Machine"
+  },
+  {
+   "startTime": 9551,
+   "title": "Build the Rails"
+  },
+  {
+   "startTime": 10249,
+   "title": "The Quiet Hum"
+  },
+  {
+   "startTime": 10314,
+   "title": "Glossary"
+  }
+ ]
+}
