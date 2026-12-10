@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ben's Listening Queue</title>
+    <link>https://don23fan-svg.github.io/listen-4a5630a75c4f/feed.xml</link>
+    <atom:link href="https://don23fan-svg.github.io/listen-4a5630a75c4f/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A personal feed of articles, essays and papers turned into audio.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 22:23:22 +0000</lastBuildDate>
+    <itunes:author>Ben</itunes:author>
+    <itunes:owner><itunes:name>Ben</itunes:name></itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Technology"/>
+    <itunes:image href="https://don23fan-svg.github.io/listen-4a5630a75c4f/cover.jpg"/>
+    <image><url>https://don23fan-svg.github.io/listen-4a5630a75c4f/cover.jpg</url><title>Ben's Listening Queue</title><link>https://don23fan-svg.github.io/listen-4a5630a75c4f/feed.xml</link></image>
+    <item>
+      <title>Solve Everything: Achieving Abundance by 2035</title>
+      <description>Full audio reading of the essay Solve Everything: Achieving Abundance by 2035 by Dr. Alexander D. Wissner-Gross and Dr. Peter H. Diamandis, read with a synthetic voice (Microsoft neural TTS). Text published by the authors at solveeverything.org.
+
+Chapters:
+0:00 Introduction
+0:12 Three Futures
+11:39 The War on Scarcity
+28:40 The Thesis
+37:52 The Mechanics
+51:04 The Lock-In
+1:09:21 The Mobilization
+1:27:55 The Engine
+1:46:32 The Moonshots
+2:22:25 The Muddle vs. The Machine
+2:39:11 Build the Rails
+2:50:49 The Quiet Hum
+2:51:54 Glossary
+
+Source: https://www.solveeverything.org/</description>
+      <itunes:summary>Full audio reading of the essay Solve Everything: Achieving Abundance by 2035 by Dr. Alexander D. Wissner-Gross and Dr. Peter H. Diamandis, read with a synthetic voice (Microsoft neural TTS). Text published by the authors at solveeverything.org.
+
+Chapters:
+0:00 Introduction
+0:12 Three Futures
+11:39 The War on Scarcity
+28:40 The Thesis
+37:52 The Mechanics
+51:04 The Lock-In
+1:09:21 The Mobilization
+1:27:55 The Engine
+1:46:32 The Moonshots
+2:22:25 The Muddle vs. The Machine
+2:39:11 Build the Rails
+2:50:49 The Quiet Hum
+2:51:54 Glossary
+
+Source: https://www.solveeverything.org/</itunes:summary>
+      <link>https://www.solveeverything.org/</link>
+      <guid isPermaLink="false">87423ca015855036b789bfaf78fd76e98185b8e3</guid>
+      <pubDate>Thu, 10 Dec 2026 22:23:22 +0000</pubDate>
+      <enclosure url="https://github.com/don23fan-svg/listen-4a5630a75c4f/releases/download/ep-solve-everything-achieving-abundance-by-2035/solve-everything-achieving-abundance-by-2035.mp3" length="92907238" type="audio/mpeg"/>
+      <itunes:duration>11613</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://don23fan-svg.github.io/listen-4a5630a75c4f/chapters/solve-everything-achieving-abundance-by-2035.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>
