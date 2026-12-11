@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 225,
+   "title": "I. From GPT-4 to AGI: Counting the OOMs"
+  },
+  {
+   "startTime": 3585,
+   "title": "II. From AGI to Superintelligence: the Intelligence Explosion"
+  },
+  {
+   "startTime": 6721,
+   "title": "IIIa. Racing to the Trillion-Dollar Cluster"
+  },
+  {
+   "startTime": 8610,
+   "title": "IIIb. Lock Down the Labs: Security for AGI"
+  },
+  {
+   "startTime": 10336,
+   "title": "IIIc. Superalignment"
+  },
+  {
+   "startTime": 12624,
+   "title": "IIId. The Free World Must Prevail"
+  },
+  {
+   "startTime": 14317,
+   "title": "IV. The Project"
+  },
+  {
+   "startTime": 16055,
+   "title": "V. Parting Thoughts: What if we're right?"
+  }
+ ]
+}
