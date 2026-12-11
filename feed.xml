@@ -6,7 +6,7 @@
     <atom:link href="https://don23fan-svg.github.io/listen-4a5630a75c4f/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A personal feed of articles, essays and papers turned into audio.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:34:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:11:24 +0000</lastBuildDate>
     <itunes:author>Ben</itunes:author>
     <itunes:owner><itunes:name>Ben</itunes:name></itunes:owner>
     <itunes:explicit>false</itunes:explicit>
@@ -61,6 +61,45 @@ Source: https://www.solveeverything.org/</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <podcast:chapters url="https://don23fan-svg.github.io/listen-4a5630a75c4f/chapters/solve-everything-achieving-abundance-by-2035.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Situational Awareness: The Decade Ahead</title>
+      <description>Leopold Aschenbrenner's June 2024 essay series on the AGI strategic picture: counting the OOMs from GPT-4 to AGI, the intelligence explosion, the trillion-dollar cluster, locking down the labs, superalignment, the free world, and The Project. Read in full, minus footnotes.
+
+Chapters:
+0:00 Introduction
+3:45 I. From GPT-4 to AGI: Counting the OOMs
+59:45 II. From AGI to Superintelligence: the Intelligence Explosion
+1:52:01 IIIa. Racing to the Trillion-Dollar Cluster
+2:23:30 IIIb. Lock Down the Labs: Security for AGI
+2:52:16 IIIc. Superalignment
+3:30:24 IIId. The Free World Must Prevail
+3:58:37 IV. The Project
+4:27:35 V. Parting Thoughts: What if we're right?
+
+Source: https://situational-awareness.ai/</description>
+      <itunes:summary>Leopold Aschenbrenner's June 2024 essay series on the AGI strategic picture: counting the OOMs from GPT-4 to AGI, the intelligence explosion, the trillion-dollar cluster, locking down the labs, superalignment, the free world, and The Project. Read in full, minus footnotes.
+
+Chapters:
+0:00 Introduction
+3:45 I. From GPT-4 to AGI: Counting the OOMs
+59:45 II. From AGI to Superintelligence: the Intelligence Explosion
+1:52:01 IIIa. Racing to the Trillion-Dollar Cluster
+2:23:30 IIIb. Lock Down the Labs: Security for AGI
+2:52:16 IIIc. Superalignment
+3:30:24 IIId. The Free World Must Prevail
+3:58:37 IV. The Project
+4:27:35 V. Parting Thoughts: What if we're right?
+
+Source: https://situational-awareness.ai/</itunes:summary>
+      <link>https://situational-awareness.ai/</link>
+      <guid isPermaLink="false">0fbb3a332f05b8ea7f0ac000129bd81ec8aa2c5f</guid>
+      <pubDate>Fri, 11 Dec 2026 15:11:24 +0000</pubDate>
+      <enclosure url="https://github.com/don23fan-svg/listen-4a5630a75c4f/releases/download/ep-situational-awareness-the-decade-ahead/situational-awareness-the-decade-ahead.mp3" length="132209408" type="audio/mpeg"/>
+      <itunes:duration>16526</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://don23fan-svg.github.io/listen-4a5630a75c4f/chapters/situational-awareness-the-decade-ahead.json" type="application/json+chapters"/>
     </item>
     <item>
       <title>Anthropic &amp; OpenAI should release their secret internal models</title>
